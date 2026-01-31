@@ -1,0 +1,13 @@
+streamlit
+numpy
+pandas
+plotly
+python-dotenv
+PyMuPDF
+langchain
+langchain-core
+langchain-groq
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+huggingface-hub
